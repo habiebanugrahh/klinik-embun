@@ -1,0 +1,113 @@
+/* ============================================================
+   KLINIK EMBUN | Skincare Treatment Clinic
+   Palette: sage, warm oat, terracotta clay, deep moss
+   Type: Ibarra Real Nova (display) + Karla (body)
+   Signature: dew-drop blob shapes (SVG) as image masks and
+   section dividers, echoing serum/dew on skin.
+   ============================================================ */
+
+:root {
+  --oat: #f3eee4;
+  --oat-soft: #eae3d4;
+  --sage: #8a9a80;
+  --sage-deep: #5f7055;
+  --clay: #c97c5d;
+  --moss: #3d4a36;
+
+  --font-display: "Ibarra Real Nova", serif;
+  --font-body: "Karla", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--oat);
+  color: var(--moss);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display { font-family: var(--font-display); font-style: italic; font-weight: 500; }
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--clay);
+}
+
+a { color: inherit; }
+
+/* Dew-drop blob mask, applied to images for an organic silhouette
+   instead of a rectangular crop. */
+/* These reference an SVG <clipPath clipPathUnits="objectBoundingBox">
+   defined once in each page (see #blob-defs). Unlike clip-path: path(),
+   objectBoundingBox coordinates (0 to 1) scale with the element's own
+   box, so the blob shape holds correctly at any screen width. */
+.blob-1 { clip-path: url(#blobShape1); }
+.blob-2 { clip-path: url(#blobShape2); }
+
+.blob-divider { width: 100%; height: 70px; display: block; }
+.blob-divider path { fill: var(--sage); opacity: 0.35; }
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  color: var(--oat);
+  background: var(--sage-deep);
+  padding: 0.95rem 2rem;
+  border-radius: 999px;
+  border: 1px solid var(--sage-deep);
+  transition: background 0.3s ease;
+}
+.btn-primary:hover { background: var(--moss); border-color: var(--moss); }
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  color: var(--moss);
+  background: transparent;
+  padding: 0.9rem 1.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--moss);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.btn-outline:hover { background: var(--moss); color: var(--oat); }
+
+.nav-link {
+  position: relative;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  padding-bottom: 2px;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: -2px;
+  width: 0; height: 2px;
+  background: var(--clay);
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+.nav-link:hover::after,
+.nav-link.active::after { width: 100%; }
+
+.card-hover { transition: transform 0.4s ease; }
+.card-hover:hover { transform: translateY(-6px); }
+
+::selection { background: var(--clay); color: var(--oat); }

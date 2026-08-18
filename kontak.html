@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak | Embun</title>
+<meta name="description" content="Booking konsultasi kondisi kulit di Klinik Embun, Bandung.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Ibarra+Real+Nova:ital,wght@0,400;0,600;1,500&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: { colors: {
+    oat: "#f3eee4", sage: "#8a9a80", clay: "#c97c5d", moss: "#3d4a36"
+  }}}}
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body data-page="kontak">
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <clipPath id="blobShape1" clipPathUnits="objectBoundingBox">
+      <path d="M0.54,0.06 C0.73,0.02 0.95,0.19 0.97,0.44 C1.0,0.71 0.84,0.94 0.59,0.97 C0.35,1.0 0.12,0.83 0.08,0.56 C0.04,0.29 0.24,0.13 0.54,0.06 Z"/>
+    </clipPath>
+    <clipPath id="blobShape2" clipPathUnits="objectBoundingBox">
+      <path d="M0.53,0.03 C0.78,0.0 0.94,0.25 0.92,0.51 C0.89,0.76 0.65,0.95 0.42,0.92 C0.18,0.89 0.03,0.65 0.06,0.4 C0.08,0.14 0.31,0.06 0.53,0.03 Z"/>
+    </clipPath>
+  </defs>
+</svg>
+
+<div data-include="partials/navbar.html"></div>
+
+<section class="pt-32 pb-16 max-w-7xl mx-auto px-6 md:px-10 grid md:grid-cols-12 gap-10 items-center">
+  <div class="md:col-span-6" data-aos="fade-right">
+    <p class="eyebrow mb-5">Kontak</p>
+    <h1 class="font-display text-4xl md:text-5xl leading-tight mb-8" style="color:var(--moss)">Yuk, Kenali Kulitmu Dulu.</h1>
+    <p class="text-[15px] leading-loose mb-10" style="color:var(--sage-deep)">
+      Konsultasi kondisi kulit tidak dikenakan biaya. Terapis akan
+      menyarankan treatment yang sesuai, atau bilang jujur kalau
+      kulitmu belum butuh apa-apa.
+    </p>
+
+    <div class="space-y-6">
+      <div class="flex gap-4">
+        <span class="eyebrow w-24 shrink-0">Lokasi</span>
+        <p class="text-[15px]" style="color:var(--sage-deep)">Jl. Progo No. 15, Bandung</p>
+      </div>
+      <div class="flex gap-4">
+        <span class="eyebrow w-24 shrink-0">Jam Buka</span>
+        <p class="text-[15px]" style="color:var(--sage-deep)">Selasa–Minggu, 10:00–20:00</p>
+      </div>
+      <div class="flex gap-4">
+        <span class="eyebrow w-24 shrink-0">WhatsApp</span>
+        <a href="https://wa.me/6281322114455" class="text-[15px] underline decoration-clay underline-offset-4">0813-2211-4455</a>
+      </div>
+      <div class="flex gap-4">
+        <span class="eyebrow w-24 shrink-0">Email</span>
+        <a href="mailto:halo@klinikembun.id" class="text-[15px] underline decoration-clay underline-offset-4">halo@klinikembun.id</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="md:col-span-6 relative" data-aos="fade-left">
+    <img src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?w=900&q=80"
+         alt="Ruang tunggu Klinik Embun" class="blob-1 w-full h-[480px] object-cover">
+  </div>
+</section>
+
+<section class="py-20 md:py-24" style="background:var(--oat-soft)">
+  <div class="max-w-2xl mx-auto px-6 md:px-10 text-center" data-aos="fade-up">
+    <p class="eyebrow mb-5">Formulir Konsultasi</p>
+    <h2 class="font-display text-3xl mb-10 italic" style="color:var(--moss)">Ceritakan Kondisi Kulitmu</h2>
+
+    <form class="space-y-5 text-left" onsubmit="event.preventDefault(); alert('Ini demo portofolio statis, formulir tidak benar-benar terkirim.');">
+      <div>
+        <label class="eyebrow block mb-2" for="nama">Nama Lengkap</label>
+        <input id="nama" type="text" class="w-full border border-sage bg-transparent rounded-2xl px-4 py-3 text-[15px] focus:outline-none focus:border-clay" placeholder="Nama kamu">
+      </div>
+      <div>
+        <label class="eyebrow block mb-2" for="jenis-kulit">Jenis Kulit (kalau tahu)</label>
+        <input id="jenis-kulit" type="text" class="w-full border border-sage bg-transparent rounded-2xl px-4 py-3 text-[15px] focus:outline-none focus:border-clay" placeholder="Kering, berminyak, kombinasi, tidak tahu">
+      </div>
+      <div>
+        <label class="eyebrow block mb-2" for="keluhan">Keluhan Kulit</label>
+        <textarea id="keluhan" rows="4" class="w-full border border-sage bg-transparent rounded-2xl px-4 py-3 text-[15px] focus:outline-none focus:border-clay" placeholder="Jerawat, flek, tekstur, atau hal lain"></textarea>
+      </div>
+      <button type="submit" class="btn-primary w-full justify-center">Kirim Pendaftaran</button>
+    </form>
+  </div>
+</section>
+
+<div data-include="partials/footer.html"></div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
